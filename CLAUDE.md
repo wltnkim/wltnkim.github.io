@@ -6,7 +6,7 @@ This repo is the single source of truth for the website and CV management.
 
 ## Key Files
 - `_pages/publications.md` — publication list (website)
-- `_pages/cv.md` — CV page with PDF link
+- `_pages/cv.md` — CV page with PDF link (about.md also links the CV PDF)
 - `_pages/about.md`, `_pages/etc.md`, `_pages/projects.md` — other pages
 - `files/main.tex` — LaTeX source for CV (git-ignored, local only)
 - `files/JisuKim_CV_YYYYMMDD.pdf` — compiled CV PDF
@@ -15,7 +15,7 @@ This repo is the single source of truth for the website and CV management.
 1. Edit `files/main.tex`
 2. Compile: `cd files && pdflatex main.tex`
 3. Copy: `cp files/main.pdf files/JisuKim_CV_YYYYMMDD.pdf`
-4. Update PDF link in `_pages/cv.md`
+4. Update PDF link in BOTH `_pages/cv.md` and `_pages/about.md` (grep `JisuKim_CV_` to confirm none are stale)
 5. Commit and push
 
 ## Publication Conventions
