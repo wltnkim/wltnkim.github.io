@@ -29,6 +29,7 @@ intl_journals:  # International Journals
     details: "Vol. 11, No. 9, 2021"
     tags: [SCIE]
     pdf: "https://doi.org/10.3390/app11094153"
+    github: "https://github.com/wltnkim/Activity-Recognition-with-Combination-of-Deeply-Learned-Visual-Attention-and-Pose-Estimation"
 
 intl_conferences:  # International Conferences
   - id: C10
@@ -38,6 +39,7 @@ intl_conferences:  # International Conferences
     details: "2026, Rome, Italy"
     tags: [accepted]
     arxiv: "https://arxiv.org/abs/2607.21347"
+    github: "https://github.com/wltnkim/QAAF-IJCB2026"
 
   - id: C9
     title: "Improving Image Classification Efficiency with Knowledge Distillation and Channel Attention"
