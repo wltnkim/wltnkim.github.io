@@ -32,4 +32,4 @@ This repo is the single source of truth for the website and CV management.
 
 ## Markdown Gotchas
 - kramdown collapses consecutive lines into one paragraph. One-item-per-line blocks outside tables/lists (e.g. SKILLS, Contacts in `about.md`) need a trailing `<br>` on every line but the last.
-- Institution names that already contain a city don't repeat it: "University of Tennessee, Knoxville, TN, USA", not "..., Knoxville, Knoxville, TN, USA"
+- Institution names that already contain a city don't repeat it: "University of Tennessee, Knoxville, TN, USA", not "..., Knoxville, Knoxville, TN, USA"; "University of Nebraska-Lincoln, NE, USA", not "..., Lincoln, NE, USA"
