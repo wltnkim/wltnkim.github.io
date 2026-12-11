@@ -1,11 +1,11 @@
 ---
-layout: archive
+layout: modern
 title: "etc"
 permalink: /etc/
 author_profile: true
 ---
 
-## AWARDS AND HONORS
+## Awards and Honors
 
 |             |    |
 | --------         | ------ |
@@ -17,13 +17,13 @@ author_profile: true
 |Nov 2018| 3rd Award, Startup idea (4th Industrial Revolution Talent Development)|
 |Feb 2018| Startup Club Best Award, Keimyung University|
 
-## PATENT
+## Patent
 
 |             |    |
 | --------         | ------ |
 | Mar 2020 | Method and device for generating depth map and  matching RGB image and depth map                        |
 
-## TEACHING EXPERIENCE
+## Teaching Experience
 
 |             |    |
 | --------         | ------ |
@@ -34,7 +34,7 @@ author_profile: true
 | Mar 2019 - Aug 2019 | Teaching Assistant, Data Structure(1), Keimyung University                         |
 
 
-## ADVISING EXPERIENCES
+## Advising Experiences
 
 |             |    |
 | --------         | ------ |

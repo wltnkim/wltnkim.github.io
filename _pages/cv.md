@@ -1,5 +1,5 @@
 ---
-layout: archive
+layout: modern
 title: "CV"
 permalink: /cv/
 author_profile: true

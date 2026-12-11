@@ -8,6 +8,7 @@ This repo is the single source of truth for the website and CV management.
 - `_pages/publications.md` — publication list (website)
 - `_pages/cv.md` — CV page with PDF link (about.md also links the CV PDF)
 - `_pages/about.md`, `_pages/etc.md`, `_pages/projects.md` — other pages
+- `_layouts/modern.html` + `assets/css/modern.css` — site look (top nav, profile sidebar) for about/publications/projects/etc/cv; sidebar fields come from `author:` in `_config.yml`, nav from `_data/navigation.yml`. Publication `J3`/`C10` prefixes and `[[pdf](...)]` links are turned into badges/pills by a small script in the layout, so keep that markdown format
 - `files/main.tex` — LaTeX source for CV (git-ignored, local only)
 - `files/JisuKim_CV_YYYYMMDD.pdf` — compiled CV PDF
 

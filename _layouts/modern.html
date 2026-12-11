@@ -1,0 +1,93 @@
+{% include base_path %}{% assign author = site.author %}<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% if page.title and page.title != "" %}{% capture doc_title %}{{ page.title }} | {{ site.title }}{% endcapture %}{% else %}{% capture doc_title %}{{ site.title }} | {{ author.headline }}{% endcapture %}{% endif %}
+  <title>{{ doc_title }}</title>
+  <meta name="description" content="{{ page.excerpt | default: site.description | strip_html | strip_newlines | escape }}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ doc_title }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="stylesheet" href="{{ base_path }}/assets/css/modern.css?v=20261210">
+</head>
+<body>
+<div class="site-shell" id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  {% capture nav_links %}
+    <a href="{{ base_path }}/"{% if page.url == "/" %} aria-current="page"{% endif %}>About</a>
+    {% for link in site.data.navigation.main %}
+    <a href="{{ base_path }}{{ link.url }}"{% if page.url == link.url %} aria-current="page"{% endif %}>{{ link.title }}</a>
+    {% endfor %}
+  {% endcapture %}
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="{{ base_path }}/">{{ author.name }}</a>
+      <nav class="site-nav" aria-label="Primary navigation">{{ nav_links }}</nav>
+      <details class="mobile-navigation">
+        <summary aria-label="Open navigation"><span aria-hidden="true">☰</span></summary>
+        <div>{{ nav_links }}</div>
+      </details>
+    </div>
+  </header>
+
+  <main class="page-layout" id="main">
+    <aside class="profile-sidebar" aria-label="Profile">
+      <div class="profile-avatar">
+        <img src="{{ base_path }}/images/{{ author.avatar }}" alt="{{ author.name }}" width="152" height="152">
+      </div>
+      <div class="profile-summary">
+        <p class="profile-name">{{ author.name }}</p>
+        <p>{{ author.headline }}<br>{{ author.employer }}</p>
+      </div>
+      {% if author.email %}<a class="profile-email-button" href="mailto:{{ author.email }}">Email</a>{% endif %}
+      <ul class="profile-meta">
+        {% if author.location %}<li><span aria-hidden="true">●</span> {{ author.location }}</li>{% endif %}
+        {% if author.email %}<li><a href="mailto:{{ author.email }}"><span aria-hidden="true">✉</span> Email</a></li>{% endif %}
+        {% if author.googlescholar %}<li><a href="{{ author.googlescholar }}"><span aria-hidden="true">◎</span> Google Scholar</a></li>{% endif %}
+        {% if author.github %}<li><a href="https://github.com/{{ author.github }}"><span aria-hidden="true">⌘</span> GitHub</a></li>{% endif %}
+        {% if author.linkedin %}<li><a href="https://www.linkedin.com/in/{{ author.linkedin }}"><span aria-hidden="true">▸</span> LinkedIn</a></li>{% endif %}
+        {% if author.orcid %}<li><a href="{{ author.orcid }}"><span aria-hidden="true">◇</span> ORCID</a></li>{% endif %}
+      </ul>
+    </aside>
+
+    <article class="content-column{% if page.pub_list %} pub-list{% endif %}">
+      <h1 class="page-title">{% if page.title and page.title != "" %}{{ page.title }}{% else %}{{ author.name }}{% endif %}</h1>
+      {{ content }}
+    </article>
+  </main>
+
+  <footer class="site-footer"><p>© {{ site.time | date: "%Y" }} {{ author.name }}</p></footer>
+</div>
+{% if page.pub_list %}
+<script>
+  // Progressive enhancement for the markdown publication list:
+  // "J3 ..." -> numbered badge, "[[pdf](...)]" -> small link pills.
+  document.querySelectorAll('.pub-list p').forEach(function (p) {
+    var first = p.firstChild;
+    if (first && first.nodeType === 3) {
+      var m = first.nodeValue.match(/^\s*([JC]\d+)\s+/);
+      if (m) {
+        var badge = document.createElement('span');
+        badge.className = 'pub-id';
+        badge.textContent = m[1];
+        first.nodeValue = first.nodeValue.slice(m[0].length);
+        p.insertBefore(badge, first);
+        p.classList.add('pub');
+      }
+    }
+    p.querySelectorAll('a').forEach(function (a) {
+      if (!/^(pdf|github|code|project|arxiv|slides|video)$/i.test(a.textContent.trim())) return;
+      a.classList.add('pub-link');
+      var prev = a.previousSibling, next = a.nextSibling;
+      if (prev && prev.nodeType === 3) prev.nodeValue = prev.nodeValue.replace(/\[$/, '');
+      if (next && next.nodeType === 3) next.nodeValue = next.nodeValue.replace(/^\]/, '');
+    });
+  });
+</script>
+{% endif %}
+</body>
+</html>

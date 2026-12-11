@@ -1,14 +1,12 @@
 ---
-layout: archive
+layout: modern
 title: "Publications"
 permalink: /publications/
 author_profile: true
+pub_list: true
 ---
 
-
-<br>
-
-# International Journals
+## International Journals
 _(\* : corresponding author)_
 
 J3 __Jisu Kim__, and Byoung-Keon Daniel Park\*, A Cross-Dataset Benchmark for Driver Behavior Recognition: Evaluating Domain Adaptation under Strong Pretrained Video Representations, _IEEE Access_, Vol. 14, 2026. (__SCIE__) [[pdf](https://doi.org/10.1109/ACCESS.2026.3749529)] [[github](https://github.com/wltnkim/cross-dataset-driver-behavior-da)]
@@ -17,9 +15,7 @@ J2 __Jisu Kim__\*, and Byoung-Keon Daniel Park, Robust Occupant Behavior Recogni
 
 J1 __Jisu Kim__, and Deokwoo Lee\*, Activity Recognition with Combination of Deeply Learned Visual Attention and Pose Estimation, _Applied Sciences_, Vol. 11, No. 9, 2021. (__SCIE__) [[pdf](https://doi.org/10.3390/app11094153)]
 
-<br>
-
-# International Conferences
+## International Conferences
 
 C10 __Jisu Kim__, and Benjamin S. Riggan\*, Quality-Aware Multimodal Fusion Reveals Implicit Identity in Valence-Arousal Features, _IEEE International Joint Conference on Biometrics (IJCB)_, 2026, Rome, Italy. (__accept__)
 
@@ -41,11 +37,7 @@ C2 Suyeol Kim, Chaehwan Hwang, __Jisu Kim__, Cheolhyeong Park, and Deokwoo Lee\*
 
 C1 __Jisu Kim__, and Deokwoo Lee\*, Improvement of a Speed for View Synthesis with Robust Feature Detection, _International Conference on Algorithms, Machine Learning and Signal Processing (AMLSP)_, 2019. (__abstract__)
 
-<br>
-
-# Domestic Journals (Korea)
-
-***
+## Domestic Journals (Korea)
 
 J4 Yoo-Sun Jung, __Jisu Kim__, and Deokwoo Lee\*, A Comparative Study of Stereo Matching Algorithms: Focusing on BM, SGBM, ELAS, _Journal of the Korea Academia-Industrial Cooperation Society_, Vol. 25, No. 11, pp. 667–673, 2024. (__KCI__) [[pdf](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11992061)]
 
@@ -55,11 +47,7 @@ J2 Juo Kim, __Jisu Kim__, Cheolhyeong Park, and Deokwoo Lee\*, Polygon-shaped Fi
 
 J1 Deokwoo Lee\*, __Jisu Kim__, and Cheolhyeong Park, Concepts of System Function and Modulation-Demodulation based Reconstruction of a 3D Object Coordinates using Active Method, _Journal of the Korea Academia-Industrial Cooperation Society_, Vol. 20, No. 5, pp. 530–537, 2019. (__KCI__) [[pdf](https://doi.org/10.5762/KAIS.2019.20.5.530)]
 
-<br>
-
-# Domestic Conferences (Korea)
-
-***
+## Domestic Conferences (Korea)
 
 C12 Jieun Kim, __Jisu Kim__, and Deokwoo Lee\*, Facial Expression Recognition using Deep Neural Network with Face Alignment Network, _Autumn Annual Conference of IEIE_, 2021, Incheon.
 
