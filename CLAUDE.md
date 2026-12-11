@@ -5,10 +5,11 @@ Academic personal website and CV for Jisu Kim (Jekyll + GitHub Pages).
 This repo is the single source of truth for the website and CV management.
 
 ## Key Files
-- `_pages/publications.md` — publication list (website)
-- `_pages/cv.md` — CV page with PDF link (about.md also links the CV PDF)
-- `_pages/about.md`, `_pages/etc.md`, `_pages/projects.md` — other pages
-- `_layouts/modern.html` + `assets/css/modern.css` — site look (top nav, profile sidebar) for about/publications/projects/etc/cv; sidebar fields come from `author:` in `_config.yml`, nav from `_data/navigation.yml`. Publication `J3`/`C10` prefixes and `[[pdf](...)]` links are turned into badges/pills by a small script in the layout, so keep that markdown format
+- `_data/publications.yml` — publication list (website). Rendered at the bottom of the About page (`/#publications`) by `_includes/publications.html`; domestic (Korea) entries sit in a collapsed block. `_pages/publications.md` is only a redirect to `/#publications`
+- `_pages/cv.md` — CV page with PDF link (about.md also links the CV PDF). cv/projects/etc pages still build but are hidden from the nav
+- `_pages/about.md` — the single main page. Section ids `{#about}`, `{#research}`, `{#education}`, `{#positions}` are nav anchors (`_data/navigation.yml`); keep them when editing headings
+- `_pages/etc.md`, `_pages/projects.md` — hidden pages
+- `_layouts/modern.html` + `assets/css/modern.css` — site look (top nav, profile sidebar) for about/publications/projects/etc/cv; sidebar fields come from `author:` in `_config.yml`, nav from `_data/navigation.yml`.
 - `files/main.tex` — LaTeX source for CV (git-ignored, local only)
 - `files/JisuKim_CV_YYYYMMDD.pdf` — compiled CV PDF
 
@@ -22,11 +23,11 @@ This repo is the single source of truth for the website and CV management.
 ## Publication Conventions
 - Numbering: oldest = smallest number (J1, C1), newest = largest. New papers get next number at top.
 - Display order: newest first (top of list)
-- Author name: always **Jisu Kim** (bold)
+- Author name: always **Jisu Kim** (bold). In `publications.yml` write it plain; the include bolds it automatically
 - Corresponding author: marked with \* after name
 - Co-author names: spell each one exactly as that paper was published — do NOT unify spellings across entries. C10 is "Benjamin S. Riggan", C8 is "Benjamin Riggan", and both are correct. Never blanket find-and-replace an author name.
 - Advisor/supervisor mentions outside publication lists (about.md EDUCATION/POSITIONS, CV) use the full name: "Benjamin S. Riggan"
-- Abstract presentations: tagged with (__abstract__)
+- Abstract presentations: `tags: [abstract]` in `publications.yml`
 - Do NOT add papers in preparation or under blind review to the public site
 
 ## Markdown Gotchas

@@ -1,18 +1,24 @@
-# main links links
+# main links (single-page site: anchors on the About page)
 main:
-    
-  - title: "CV"
-    url: /cv/
+  - title: "Research"
+    url: /#research
+
+  - title: "Education"
+    url: /#education
+
+  - title: "Positions"
+    url: /#positions
 
   - title: "Publications"
-    url: /publications/
+    url: /#publications
 
-  - title: "Projects"
-    url: /projects/
-
-  - title: "etc"
-    url: /etc/
-
+  # Pages below still exist but are hidden from the nav.
+  #- title: "CV"
+  #  url: /cv/
+  #- title: "Projects"
+  #  url: /projects/
+  #- title: "etc"
+  #  url: /etc/
   #- title: "Blog Posts"
   #  url: /year-archive/
   #- title: "Talks"

@@ -1,0 +1,12 @@
+{% assign d = site.data.publications %}
+<section class="pub-section" id="publications">
+<h2>Publications</h2>
+<p class="pub-note">* corresponding author</p>
+{% include pub-group.html key="intl_journals" title="International Journals" %}
+{% include pub-group.html key="intl_conferences" title="International Conferences" %}
+<details class="pub-more">
+<summary>Domestic publications (Korea) · {{ d.domestic_journals.size | plus: d.domestic_conferences.size }}</summary>
+{% include pub-group.html key="domestic_journals" title="Domestic Journals" %}
+{% include pub-group.html key="domestic_conferences" title="Domestic Conferences" %}
+</details>
+</section>
