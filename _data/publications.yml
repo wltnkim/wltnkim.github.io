@@ -1,7 +1,7 @@
 # Publication list shown at the bottom of the About page (/#publications).
 # Conventions: newest first; ids are numbered oldest = 1. "Jisu Kim" is bolded automatically.
 # Mark the corresponding author with * after the name. Spell co-authors exactly as published.
-# tags: SCIE / KCI / accepted / abstract. Optional links: pdf, github.
+# tags: SCIE / KCI / accepted / abstract. Optional links: pdf, arxiv, github.
 
 intl_journals:  # International Journals
   - id: J3
@@ -37,6 +37,7 @@ intl_conferences:  # International Conferences
     venue: "IEEE International Joint Conference on Biometrics (IJCB)"
     details: "2026, Rome, Italy"
     tags: [accepted]
+    arxiv: "https://arxiv.org/abs/2607.21347"
 
   - id: C9
     title: "Improving Image Classification Efficiency with Knowledge Distillation and Channel Attention"

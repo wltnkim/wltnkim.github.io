@@ -5,7 +5,7 @@ Academic personal website and CV for Jisu Kim (Jekyll + GitHub Pages).
 This repo is the single source of truth for the website and CV management.
 
 ## Key Files
-- `_data/publications.yml` — publication list (website). Rendered at the bottom of the About page (`/#publications`) by `_includes/publications.html`; domestic (Korea) entries sit in a collapsed block. `_pages/publications.md` is only a redirect to `/#publications`
+- `_data/publications.yml` — publication list (website). Rendered at the bottom of the About page (`/#publications`) by `_includes/publications.html`; domestic (Korea) entries sit in a collapsed block.
 - `_pages/cv.md` — CV page with PDF link (about.md also links the CV PDF). cv/projects/etc pages still build but are hidden from the nav
 - `_pages/about.md` — the single main page. Section ids `{#about}`, `{#research}`, `{#education}`, `{#positions}` are nav anchors (`_data/navigation.yml`); keep them when editing headings
 - `_pages/etc.md`, `_pages/projects.md` — hidden pages

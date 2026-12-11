@@ -3,10 +3,10 @@
 {% for pub in site.data.publications[include.key] %}
 <li class="publication-item">
 <div class="publication-copy">
-<h4>{% if pub.pdf %}<a class="publication-title-link" href="{{ pub.pdf }}" target="_blank" rel="noopener">{{ pub.title | escape }}</a>{% else %}{{ pub.title | escape }}{% endif %}</h4>
+{% assign title_url = pub.pdf | default: pub.arxiv %}<h4>{% if title_url %}<a class="publication-title-link" href="{{ title_url }}" target="_blank" rel="noopener">{{ pub.title | escape }}</a>{% else %}{{ pub.title | escape }}{% endif %}</h4>
 <p class="publication-authors">{{ pub.authors | escape | replace: "Jisu Kim", "<strong>Jisu Kim</strong>" }}</p>
 <p class="publication-venue"><em>{{ pub.venue | escape }}</em>{% if pub.details and pub.details != "" %}, {{ pub.details | escape }}{% endif %}</p>
-{% if pub.pdf or pub.github %}<p class="publication-links">{% if pub.pdf %}<a class="pub-link" href="{{ pub.pdf }}" target="_blank" rel="noopener">PDF</a>{% endif %}{% if pub.github %}<a class="pub-link" href="{{ pub.github }}" target="_blank" rel="noopener">Code</a>{% endif %}</p>{% endif %}
+{% if pub.pdf or pub.arxiv or pub.github %}<p class="publication-links">{% if pub.pdf %}<a class="pub-link" href="{{ pub.pdf }}" target="_blank" rel="noopener">PDF</a>{% endif %}{% if pub.arxiv %}<a class="pub-link" href="{{ pub.arxiv }}" target="_blank" rel="noopener">arXiv</a>{% endif %}{% if pub.github %}<a class="pub-link" href="{{ pub.github }}" target="_blank" rel="noopener">Code</a>{% endif %}</p>{% endif %}
 </div>
 <div class="publication-tags"><span class="publication-number">{{ pub.id }}</span>{% for t in pub.tags %}<span>{{ t }}</span>{% endfor %}</div>
 </li>
