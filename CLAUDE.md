@@ -17,7 +17,7 @@ This repo is the single source of truth for the website and CV management.
 1. Edit `files/main.tex`
 2. Compile: `cd files && pdflatex main.tex`
 3. Copy: `cp files/main.pdf files/JisuKim_CV_YYYYMMDD.pdf`
-4. Update PDF link in BOTH `_pages/cv.md` and `_pages/about.md` (grep `JisuKim_CV_` to confirm none are stale)
+4. Update PDF link in BOTH `_pages/cv.md` and `_pages/about.md` (grep `JisuKim_CV_` to confirm none are stale). Change only the filename and keep the trailing `{:target="_blank" rel="noopener"}` so the PDF opens in a new tab
 5. Commit and push
 
 ## Publication Conventions

@@ -14,7 +14,7 @@ redirect_from:
 
 I am a Ph.D. student in Electrical Engineering at [University of Tennessee, Knoxville](https://www.utk.edu/), TN, USA. I received my M.S. and B.S. degrees in Computer Engineering from [Keimyung University](https://www.kmu.ac.kr/uni/main/main.jsp), Daegu, South Korea. My research focuses on developing robust computer vision and machine learning models for understanding human behavior in complex, real-world environments. I specialize in leveraging multimodal data and sequence modeling to address challenges in automotive and human-computer interaction domains.
 
-For more, please look up my [Curriculum Vitae](http://wltnkim.github.io/files/JisuKim_CV_20261103.pdf).
+For more, please look up my [Curriculum Vitae](http://wltnkim.github.io/files/JisuKim_CV_20261103.pdf){:target="_blank" rel="noopener"}.
 
 ## Research Interests {#research}
 * Computer Vision for Human Behavior Understanding
